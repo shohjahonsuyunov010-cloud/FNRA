@@ -1,1 +1,1 @@
-# FINORa
+# FINa
